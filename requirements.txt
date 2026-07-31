@@ -1,0 +1,5 @@
+# Python dependencies for data scripts and tests
+# Note: fish-speech dependencies are installed separately on the cloud instance
+huggingface_hub>=0.20.0
+requests>=2.28.0
+pytest>=7.0.0
