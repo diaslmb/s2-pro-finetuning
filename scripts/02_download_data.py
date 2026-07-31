@@ -13,7 +13,7 @@ def download_dataset(output_dir: str) -> None:
 
     print(f"Downloading {DATASET_REPO} to {output_path}...")
     cmd = [
-        "huggingface-cli", "download",
+        "hf", "download",
         DATASET_REPO,
         "--repo-type", "dataset",
         "--local-dir", str(output_path),

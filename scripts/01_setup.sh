@@ -39,15 +39,15 @@ cd ..
 echo "--- Installing fish-audio-preprocess ---"
 pip install fish-audio-preprocess || echo "WARNING: fish-audio-preprocess install failed"
 
-# Install huggingface-cli
+# Install huggingface hub (provides `hf` CLI)
 echo "--- Installing huggingface_hub ---"
-pip install huggingface_hub
+pip install -U huggingface_hub
 
 # Download S2-Pro model
 echo "--- Downloading fishaudio/s2-pro model (11 GB) ---"
 if [ ! -d "checkpoints/s2-pro" ]; then
     mkdir -p checkpoints
-    huggingface-cli download fishaudio/s2-pro --local-dir checkpoints/s2-pro
+    hf download fishaudio/s2-pro --local-dir checkpoints/s2-pro
 else
     echo "S2-Pro model already downloaded, skipping"
 fi
